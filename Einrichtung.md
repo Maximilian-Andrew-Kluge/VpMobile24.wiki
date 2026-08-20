@@ -1,4 +1,3 @@
-# Einrichtung
 
 Nach der Installation kannst du VpMobile24 direkt in Home Assistant einrichten.
 
