@@ -1,7 +1,3 @@
-[![Version](https://img.shields.io/badge/Stable-v2.5.5-22c55e?style=flat-square&logo=homeassistant&logoColor=white)](https://github.com/Maximilian-Andrew-Kluge/VpMobile24/releases/latest) [![Beta](https://img.shields.io/badge/Beta-v2.5.6.1-f59e0b?style=flat-square)](https://github.com/Maximilian-Andrew-Kluge/VpMobile24/releases)
-
----
-
 🏠 **[Startseite](Home)**
 
 ---
